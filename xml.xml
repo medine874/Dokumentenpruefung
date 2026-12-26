@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Datensaetze xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Eintrag>
+		<ID>MIS-1</ID>
+		<Titel>Plan</Titel>
+		<Version>v1.0</Version>
+	</Eintrag>
+	<Eintrag>
+		<ID>MIS-2</ID>
+		<Titel>Report</Titel>
+		<Version>1.0</Version>
+	</Eintrag>
+	<Eintrag>
+		<ID>MIS-3</ID>
+		<Titel>Sicherheit</Titel>
+	</Eintrag>
+</Datensaetze>
